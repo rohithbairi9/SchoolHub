@@ -1,0 +1,68 @@
+/* Admins.css */
+.admins-page {
+    padding: 20px;
+    background-color: #f7f8fa; /* light grey background */
+    min-height: 100vh;
+    border-radius: 10px;
+  }
+  
+  .admins-page .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .admins-page .header h1 {
+    color: #1e3a8a; /* deep blue heading */
+    font-size: 1.8rem;
+    font-weight: 600;
+  }
+  
+  .admins-page .header button {
+    background-color: #2d79c0; /* primary blue */
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .admins-page .header button:hover {
+    background-color: #2665b8; /* darker blue on hover */
+    transform: scale(1.05);
+  }
+  
+  .admins-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+  
+  .admins-table th,
+  .admins-table td {
+    border: 1px solid #e5e7eb;
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 0.95rem;
+  }
+  
+  .admins-table th {
+    background-color: #f1f5f9; /* very light grey */
+    font-weight: 600;
+    color: #1e3a8a; /* blue heading text */
+  }
+  
+  .admins-table tr:nth-child(even) {
+    background-color: #f9fafb; /* alternate row grey */
+  }
+  
+  .admins-table tr:hover {
+    background-color: #e0f2fe; /* light blue highlight */
+  }
+  

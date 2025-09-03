@@ -1,0 +1,67 @@
+.students-page {
+    padding: 20px;
+    background-color: #f7f8fa; /* light grey background */
+    min-height: 100vh;
+    border-radius: 10px;
+}
+
+.students-page .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.students-page .header h1 {
+    color: #1e3a8a; /* deep blue heading */
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.add-student-btn {
+    background-color: #2d79c0; /* primary blue */
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.add-student-btn:hover {
+    background-color: #2665b8; /* darker blue on hover */
+    transform: scale(1.05);
+}
+
+.students-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.students-table th,
+.students-table td {
+    border: 1px solid #e5e7eb;
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.students-table th {
+    background-color: #f1f5f9; /* very light grey */
+    font-weight: 600;
+    color: #1e3a8a; /* blue heading text */
+}
+
+.students-table tr:nth-child(even) {
+    background-color: #f9fafb; /* alternate row grey */
+}
+
+.students-table tr:hover {
+    background-color: #e0f2fe; /* light blue highlight */
+}

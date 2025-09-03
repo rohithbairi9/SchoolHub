@@ -1,0 +1,103 @@
+/* .teachers-page {
+    padding: 20px;
+  
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+  
+      .add-teacher-btn {
+        background-color: #4caf50;
+        color: white;
+        padding: 8px 12px;
+        border-radius: 5px;
+        text-decoration: none;
+      }
+    }
+  
+    .teachers-table {
+      width: 100%;
+      border-collapse: collapse;
+  
+      th, td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+      }
+  
+      th {
+        background-color: #f2f2f2;
+      }
+    }
+  }
+   */
+
+   .teachers-page {
+    padding: 20px;
+    background-color: #f7f8fa; /* light grey background */
+    min-height: 100vh;
+    border-radius: 10px;
+  
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+  
+      h2 {
+        color: #1e3a8a; /* deep blue heading */
+        font-size: 1.8rem;
+        font-weight: 600;
+      }
+  
+      .add-teacher-btn {
+        background-color: #2d79c0; /* primary blue */
+        color: white;
+        padding: 10px 16px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        border:none;
+  
+        &:hover {
+          background-color: #2665b8; /* darker blue on hover */
+          transform: scale(1.05);
+        }
+      }
+    }
+  
+    .teachers-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      /* border-color: #2563eb; */
+  
+      th,
+      td {
+        border: 1px solid #e5e7eb;
+        padding: 12px 15px;
+        text-align: left;
+        font-size: 0.95rem;
+      }
+  
+      th {
+        background-color: #f1f5f9; /* very light grey */
+        font-weight: 600;
+        color: #1e3a8a; /* blue heading text */
+      }
+  
+      tr:nth-child(even) {
+        background-color: #f9fafb; /* alternate row grey */
+      }
+  
+      tr:hover {
+        background-color: #e0f2fe; /* light blue highlight */
+      }
+    }
+  }
+  
